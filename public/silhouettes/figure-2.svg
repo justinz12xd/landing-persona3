@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 400" fill="currentColor">
+  <ellipse cx="100" cy="50" rx="35" ry="40"/>
+  <path d="M60 105 Q100 120 140 100 L135 370 Q100 400 65 370 Z"/>
+  <path d="M75 130 L50 250 L85 255 L95 125 Z"/>
+  <path d="M125 130 L150 250 L115 255 L105 125 Z"/>
+  <path d="M85 200 L70 380 L110 385 L120 195 Z"/>
+</svg>

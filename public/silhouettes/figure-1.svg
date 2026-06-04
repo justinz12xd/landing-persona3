@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 400" fill="currentColor">
+  <ellipse cx="100" cy="55" rx="38" ry="42"/>
+  <path d="M55 110 Q100 95 145 110 L160 380 Q100 395 40 380 Z"/>
+  <path d="M30 200 L10 320 L45 330 L70 180 Z"/>
+  <path d="M170 200 L190 320 L155 330 L130 180 Z"/>
+</svg>
